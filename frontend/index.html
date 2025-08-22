@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Crop Yield Forecasting</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">🌾 SmartFarm AI</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#train">Train</a></li>
+      <li><a href="#predict">Predict</a></li>
+      <li><a href="#metrics">Metrics</a></li>
+      <li><a href="#settings">Settings</a></li>
+      <li><a href="#logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <h1>🌱 Smart Crop Yield Forecasting</h1>
+    <p>Use AI to predict yields based on environmental & agricultural data.</p>
+  </header>
+
+  <main>
+    <!-- Train Section -->
+    <section id="train" class="card">
+      <h2>📊 Train Model</h2>
+      <input type="file" id="csvFile" accept=".csv" />
+      <button id="trainBtn">Train Model</button>
+      <pre id="trainOutput"></pre>
+      <canvas id="metricChart"></canvas>
+    </section>
+
+    <!-- Predict Section -->
+    <section id="predict" class="card">
+      <h2>🌾 Predict Yield</h2>
+      <form id="predictForm" class="grid">
+        <div>
+          <label>Rainfall (mm)</label>
+          <input type="number" name="rainfall" step="any" />
+        </div>
+        <div>
+          <label>Temperature (°C)</label>
+          <input type="number" name="temperature" step="any" />
+        </div>
+        <div>
+          <label>Soil Quality</label>
+          <input type="text" name="soil_quality" />
+        </div>
+      </form>
+      <button id="addRowBtn">➕ Add Another Row</button>
+      <button id="predictBtn">Predict</button>
+      <pre id="predictOutput"></pre>
+    </section>
+
+    <!-- Metrics Section -->
+    <section id="metrics" class="card">
+      <h2>📈 Model Metrics</h2>
+      <button id="checkModelBtn">Check Model Status</button>
+      <span id="modelBadge" class="badge">Not Trained</span>
+      <pre id="metricOutput"></pre>
+    </section>
+
+    <!-- Settings Section -->
+    <section id="settings" class="card">
+      <h2>⚙️ Settings</h2>
+      <p>Here you can configure user details and basic preferences.</p>
+    </section>
+
+    <!-- Logout Section -->
+    <section id="logout" class="card">
+      <h2>🚪 Logout</h2>
+      <p>You are logged in as <strong>Farmer</strong>.</p>
+      <button>Logout</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

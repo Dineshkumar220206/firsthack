@@ -1,0 +1,15 @@
+{
+  "numerical": [
+    "rainfall_mm",
+    "sowing_date_year",
+    "sowing_date_month",
+    "sowing_date_doy"
+  ],
+  "categorical": [
+    "crop_type",
+    "region",
+    "irrigation_type"
+  ],
+  "date": [],
+  "target": "yield_kg_per_hectare"
+}

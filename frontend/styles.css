@@ -1,0 +1,167 @@
+/* Reset + Font */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #3e8e41, #2a623d, #1d3d29);
+  background-attachment: fixed;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 50, 0, 0.85);
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  color: #e0ffe0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links li a:hover {
+  color: #90ee90;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6") no-repeat center/cover;
+  color: #fff;
+  border-bottom: 3px solid #2e7d32;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Card Layout */
+main {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.card {
+  background: rgba(0,0,0,0.55);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* Grid for inputs */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.grid label {
+  display: block;
+  margin-bottom: 4px;
+}
+.grid input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  background: #4caf50;
+  border: none;
+  padding: 10px 16px;
+  margin: 6px 4px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #45a049;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  margin-left: 10px;
+  border-radius: 8px;
+  border: 1px solid #2e7d32;
+  background: #2a354f;
+  font-size: 0.85rem;
+}
+
+/* Preformatted output */
+pre {
+  background: rgba(0,0,0,0.6);
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+/* Hero Section Styling */
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.8rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: #dfffe0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  line-height: 1.5;
+}
+
+/* Input Fields inside Predict Form */
+#predict-form {
+  display: grid;
+  gap: 1rem;   /* space between input fields */
+  margin-bottom: 1rem;
+}
+
+#predict-form input {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 15px;   /* more rounded */
+  outline: none;
+  font-size: 1rem;
+  background: #f8fff8;
+  color: #333;
+}
+
+#predict-form input:focus {
+  box-shadow: 0 0 10px #90ee90;
+}
